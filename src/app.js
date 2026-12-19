@@ -6,7 +6,7 @@ const app = express()
 
 app.use(express.json())
 
-/* required all these routes here */
+/* required all these routes here. */
 const authRouter = require("./routes/auth.routes")
 
 /* all these routes here */
